@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #d4145a, #6a0dad);
+}
+
+.main-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-wrapper {
+  width: 90%;
+  max-width: 1100px;
+  display: flex;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+
+.left-panel {
+  width: 50%;
+  background: #2b014f;
+  color: white;
+  padding: 40px;
+}
+
+.left-panel h2 {
+  font-size: 28px;
+  line-height: 1.4;
+}
+
+.left-panel span {
+  color: #ff4da6;
+}
+
+.info {
+  margin-top: 30px;
+}
+
+.info p {
+  margin: 10px 0;
+}
+
+
+.submitted-box {
+  margin-top: 30px;
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+
+.right-panel {
+  width: 50%;
+  background: #eee;
+  padding: 40px;
+}
+
+.right-panel form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.right-panel input,
+.right-panel select,
+.right-panel textarea {
+  border: none;
+  border-bottom: 2px solid #999;
+  padding: 10px;
+  background: transparent;
+  outline: none;
+}
+
+.skills {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.skills label {
+  background: #ddd;
+  padding: 5px 10px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  background: #d4145a;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+  .form-wrapper {
+    flex-direction: column;
+  }
+
+  .left-panel,
+  .right-panel {
+    width: 100%;
+  }
+}
+
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+.reset-btn {
+  background: #999;
+}
+
+.reset-btn:hover {
+  background: #555;
+}
